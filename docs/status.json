@@ -1,83 +1,82 @@
 {
-  "last_run": "2026-11-29T10:39:22Z",
-  "total": 1391,
-  "added": 2,
+  "last_run": "2026-11-29T19:25:18Z",
+  "total": 1396,
+  "added": 5,
   "archived_total": 206,
-  "last_new": "2026-11-29T10:39:22Z",
+  "last_new": "2026-11-29T19:25:18Z",
   "sources": {
     "google_news": {
       "status": "ok",
-      "fetched": 170,
-      "new": 1,
-      "noise": 2,
-      "duplicate": 140,
+      "fetched": 153,
+      "new": 0,
+      "noise": 1,
+      "duplicate": 133,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-29T10:39:22Z"
     },
     "youtube": {
       "status": "ok",
       "fetched": 75,
-      "new": 1,
-      "noise": 8,
-      "duplicate": 40,
+      "new": 3,
+      "noise": 5,
+      "duplicate": 44,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
-      "last_new": "2026-11-29T10:39:22Z"
+      "last_success": "2026-11-29T19:25:18Z",
+      "last_new": "2026-11-29T19:25:18Z"
     },
     "bluesky": {
       "status": "ok",
       "fetched": 145,
-      "new": 0,
+      "new": 2,
       "noise": 7,
-      "duplicate": 88,
+      "duplicate": 89,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
-      "last_new": "2026-11-28T13:15:43Z"
+      "last_success": "2026-11-29T19:25:18Z",
+      "last_new": "2026-11-29T19:25:18Z"
     },
     "newsdata": {
       "status": "ok",
-      "fetched": 0,
+      "fetched": 2,
       "new": 0,
       "noise": 0,
-      "duplicate": 0,
+      "duplicate": 2,
       "errors": [],
       "consecutive_failures": 0,
-      "consecutive_empty": 1,
-      "last_success": "2026-11-29T10:39:22Z",
+      "consecutive_empty": 0,
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-18T04:33:23Z"
     },
     "gdelt": {
-      "status": "failed",
+      "status": "degraded",
       "fetched": 0,
       "new": 0,
       "noise": 0,
       "duplicate": 0,
       "errors": [
-        "HTTP 429 for \"Toyota GR GT\"",
-        "HTTP 429 for \"GR GT\" toyota"
+        "HTTP 429 for \"Toyota GR GT\""
       ],
-      "consecutive_failures": 2,
-      "consecutive_empty": 0,
-      "last_success": "2026-11-28T21:03:37Z",
+      "consecutive_failures": 0,
+      "consecutive_empty": 1,
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": null
     },
     "bing_news": {
       "status": "ok",
-      "fetched": 26,
+      "fetched": 24,
       "new": 0,
       "noise": 0,
-      "duplicate": 25,
+      "duplicate": 23,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-27T22:07:11Z"
     },
     "mastodon": {
@@ -89,7 +88,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-26T11:05:30Z"
     },
     "hackernews": {
@@ -101,7 +100,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-10-12T18:12:08Z"
     },
     "lemmy": {
@@ -113,7 +112,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": null
     },
     "podcasts": {
@@ -125,7 +124,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-27T02:57:05Z"
     },
     "forum:grgtforum.com/forums/-/index.rss": {
@@ -137,7 +136,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-26T20:16:56Z"
     },
     "forum:lexusenthusiast.com/forums/forums/toyota-GR/index.rss": {
@@ -149,7 +148,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": "2026-11-25T17:25:04Z"
     },
     "youtube_comments": {
@@ -161,7 +160,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-11-29T10:39:22Z",
+      "last_success": "2026-11-29T19:25:18Z",
       "last_new": null
     }
   },
