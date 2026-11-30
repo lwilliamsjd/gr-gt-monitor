@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-11-29T19:25:18Z",
+ "updated_at": "2026-11-30T02:01:32Z",
  "videos": {
-  "Y1OyREHWHR4": {
-   "title": "GR GT V-8 Twin Turbo Hybrid Engine Revving! Toyota Lexus Century Gazoo Racing",
-   "url": "https://youtube.com/watch?v=Y1OyREHWHR4",
-   "comment_count": 4,
-   "sampled": 4,
-   "positive": 1,
-   "neutral": 3,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.107,
-   "updated_at": "2026-11-29T19:25:18Z"
-  },
   "sAyk3Oj3PCc": {
    "title": "Inside the 2025 GR GT Prototype with DLSS 5! 🤯 (Wheel Cam)",
    "url": "https://youtube.com/watch?v=sAyk3Oj3PCc",
@@ -23,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": null,
-   "updated_at": "2026-11-29T19:25:18Z"
+   "updated_at": "2026-11-30T02:01:32Z"
   },
   "YugSMhrwDsw": {
    "title": "2026 Toyota GR GT – The Ultimate Japanese Supercar | Cinematic 4K Showcase #toyotagrgt #shorts",
@@ -35,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.421,
-   "updated_at": "2026-11-29T19:25:18Z"
+   "updated_at": "2026-11-30T02:01:32Z"
   },
   "wqMkuqf4eXs": {
    "title": "From Mud to Masterpiece! White Toyota GR GT Extreme Detailing",
@@ -47,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-11-29T19:25:18Z"
+   "updated_at": "2026-11-30T02:01:32Z"
   },
   "eD971zqziZA": {
    "title": "Why Toyota Put the GR GT’s Gearbox in the Back",
@@ -59,13 +47,13 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.457,
-   "updated_at": "2026-11-29T19:25:18Z"
+   "updated_at": "2026-11-30T02:01:32Z"
   }
  },
  "totals": {
-  "sampled": 7,
-  "positive": 3,
-  "neutral": 4,
+  "sampled": 3,
+  "positive": 2,
+  "neutral": 1,
   "negative": 0,
   "unscored": 0
  }
