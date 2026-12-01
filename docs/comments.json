@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-01T02:36:58Z",
+ "updated_at": "2026-12-01T21:33:40Z",
  "videos": {
-  "sAyk3Oj3PCc": {
-   "title": "Inside the 2025 GR GT Prototype with DLSS 5! 🤯 (Wheel Cam)",
-   "url": "https://youtube.com/watch?v=sAyk3Oj3PCc",
-   "comment_count": 1,
-   "sampled": 0,
-   "positive": 0,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": null,
-   "updated_at": "2026-12-01T02:36:58Z"
-  },
   "YugSMhrwDsw": {
    "title": "2026 Toyota GR GT – The Ultimate Japanese Supercar | Cinematic 4K Showcase #toyotagrgt #shorts",
    "url": "https://youtube.com/watch?v=YugSMhrwDsw",
@@ -23,19 +11,19 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.421,
-   "updated_at": "2026-12-01T02:36:58Z"
+   "updated_at": "2026-12-01T21:33:40Z"
   },
   "wqMkuqf4eXs": {
    "title": "From Mud to Masterpiece! White Toyota GR GT Extreme Detailing",
    "url": "https://youtube.com/watch?v=wqMkuqf4eXs",
-   "comment_count": 1,
-   "sampled": 1,
+   "comment_count": 2,
+   "sampled": 2,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 2,
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-01T02:36:58Z"
+   "updated_at": "2026-12-01T21:33:40Z"
   },
   "eD971zqziZA": {
    "title": "Why Toyota Put the GR GT’s Gearbox in the Back",
@@ -47,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.457,
-   "updated_at": "2026-12-01T02:36:58Z"
+   "updated_at": "2026-12-01T21:33:40Z"
   },
   "8FkXwnOMDEs": {
    "title": "GR GT: The ultimate machine #toyota #gazooracing #shorts",
@@ -59,13 +47,25 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-01T02:36:58Z"
+   "updated_at": "2026-12-01T21:33:40Z"
+  },
+  "hpKOfuBdgpE": {
+   "title": "TOYOTA GR GT – The Future of Supercars Is Here! 🔥🏎️",
+   "url": "https://youtube.com/watch?v=hpKOfuBdgpE",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 1,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.938,
+   "updated_at": "2026-12-01T21:33:40Z"
   }
  },
  "totals": {
-  "sampled": 4,
-  "positive": 2,
-  "neutral": 2,
+  "sampled": 6,
+  "positive": 3,
+  "neutral": 3,
   "negative": 0,
   "unscored": 0
  }
