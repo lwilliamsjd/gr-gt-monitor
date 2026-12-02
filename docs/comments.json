@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-01T21:33:40Z",
+ "updated_at": "2026-12-02T17:35:38Z",
  "videos": {
-  "YugSMhrwDsw": {
-   "title": "2026 Toyota GR GT – The Ultimate Japanese Supercar | Cinematic 4K Showcase #toyotagrgt #shorts",
-   "url": "https://youtube.com/watch?v=YugSMhrwDsw",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 1,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.421,
-   "updated_at": "2026-12-01T21:33:40Z"
-  },
   "wqMkuqf4eXs": {
    "title": "From Mud to Masterpiece! White Toyota GR GT Extreme Detailing",
    "url": "https://youtube.com/watch?v=wqMkuqf4eXs",
@@ -23,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-01T21:33:40Z"
+   "updated_at": "2026-12-02T17:35:38Z"
   },
   "eD971zqziZA": {
    "title": "Why Toyota Put the GR GT’s Gearbox in the Back",
@@ -35,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.457,
-   "updated_at": "2026-12-01T21:33:40Z"
+   "updated_at": "2026-12-02T17:35:38Z"
   },
   "8FkXwnOMDEs": {
    "title": "GR GT: The ultimate machine #toyota #gazooracing #shorts",
@@ -47,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-01T21:33:40Z"
+   "updated_at": "2026-12-02T17:35:38Z"
   },
   "hpKOfuBdgpE": {
    "title": "TOYOTA GR GT – The Future of Supercars Is Here! 🔥🏎️",
@@ -59,14 +47,38 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.938,
-   "updated_at": "2026-12-01T21:33:40Z"
+   "updated_at": "2026-12-02T17:35:38Z"
+  },
+  "j442LGX_8aE": {
+   "title": "Toyota GR GT 2027: A New Japanese Supercar Era Begins",
+   "url": "https://youtube.com/watch?v=j442LGX_8aE",
+   "comment_count": 2,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-02T17:35:38Z"
+  },
+  "-A0cUZ-cVkg": {
+   "title": "GR GT",
+   "url": "https://youtube.com/watch?v=-A0cUZ-cVkg",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 1,
+   "avg_score": null,
+   "updated_at": "2026-12-02T17:35:38Z"
   }
  },
  "totals": {
-  "sampled": 6,
-  "positive": 3,
-  "neutral": 3,
+  "sampled": 7,
+  "positive": 2,
+  "neutral": 4,
   "negative": 0,
-  "unscored": 0
+  "unscored": 1
  }
 }
