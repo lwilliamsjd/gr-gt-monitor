@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-05T01:55:31Z",
+ "updated_at": "2026-12-05T10:54:35Z",
  "videos": {
   "8FkXwnOMDEs": {
    "title": "GR GT: The ultimate machine #toyota #gazooracing #shorts",
@@ -11,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-05T01:55:31Z"
+   "updated_at": "2026-12-05T10:54:35Z"
   },
   "hpKOfuBdgpE": {
    "title": "TOYOTA GR GT – The Future of Supercars Is Here! 🔥🏎️",
@@ -23,19 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.938,
-   "updated_at": "2026-12-05T01:55:31Z"
-  },
-  "j442LGX_8aE": {
-   "title": "Toyota GR GT 2027: A New Japanese Supercar Era Begins",
-   "url": "https://youtube.com/watch?v=j442LGX_8aE",
-   "comment_count": 2,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-05T01:55:31Z"
+   "updated_at": "2026-12-05T10:54:35Z"
   },
   "-A0cUZ-cVkg": {
    "title": "GR GT",
@@ -47,19 +35,19 @@
    "negative": 0,
    "unscored": 25,
    "avg_score": null,
-   "updated_at": "2026-12-05T01:55:31Z"
+   "updated_at": "2026-12-05T10:54:35Z"
   },
   "JJyAvsthAjM": {
    "title": "GR GT IS HERE!! Toyota’s V8 super car!",
    "url": "https://youtube.com/watch?v=JJyAvsthAjM",
-   "comment_count": 3,
-   "sampled": 3,
-   "positive": 2,
+   "comment_count": 7,
+   "sampled": 5,
+   "positive": 4,
    "neutral": 0,
    "negative": 1,
    "unscored": 0,
-   "avg_score": 0.404,
-   "updated_at": "2026-12-05T01:55:31Z"
+   "avg_score": 0.524,
+   "updated_at": "2026-12-05T10:54:35Z"
   },
   "GeW-VQrDD1c": {
    "title": "Toyota GR GT #toyota",
@@ -71,13 +59,13 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-05T01:55:31Z"
+   "updated_at": "2026-12-05T10:54:35Z"
   }
  },
  "totals": {
-  "sampled": 32,
-  "positive": 3,
-  "neutral": 3,
+  "sampled": 33,
+  "positive": 5,
+  "neutral": 2,
   "negative": 1,
   "unscored": 25
  }
