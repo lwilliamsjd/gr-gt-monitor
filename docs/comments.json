@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T01:56:12Z",
+ "updated_at": "2026-12-07T11:45:30Z",
  "videos": {
   "JJyAvsthAjM": {
    "title": "GR GT IS HERE!! Toyota’s V8 super car!",
@@ -11,7 +11,7 @@
    "negative": 1,
    "unscored": 0,
    "avg_score": 0.379,
-   "updated_at": "2026-12-07T01:56:12Z"
+   "updated_at": "2026-12-07T11:45:30Z"
   },
   "GeW-VQrDD1c": {
    "title": "Toyota GR GT #toyota",
@@ -25,29 +25,17 @@
    "avg_score": 0.0,
    "updated_at": "2026-12-07T01:56:12Z"
   },
-  "koDnNpJuvmE": {
-   "title": "#Motu Patalu #grgt",
-   "url": "https://youtube.com/watch?v=koDnNpJuvmE",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-07T01:56:12Z"
-  },
   "JWNdqTkaPYo": {
    "title": "Top 10 FASTEST GT Cars In The World 2027 - New Toyota GR GT is a Porsche KILLER!",
    "url": "https://youtube.com/watch?v=JWNdqTkaPYo",
-   "comment_count": 1,
-   "sampled": 1,
+   "comment_count": 2,
+   "sampled": 2,
    "positive": 1,
-   "neutral": 0,
+   "neutral": 1,
    "negative": 0,
    "unscored": 0,
-   "avg_score": 0.765,
-   "updated_at": "2026-12-07T01:56:12Z"
+   "avg_score": 0.383,
+   "updated_at": "2026-12-07T11:45:30Z"
   },
   "NgfPUkScr1M": {
    "title": "Toyota GR GT REVEALED — 641 HP Twin-Turbo V8 Supercar With NO Toyota Badge",
@@ -59,7 +47,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.136,
-   "updated_at": "2026-12-07T01:56:12Z"
+   "updated_at": "2026-12-07T11:45:30Z"
   },
   "7Kqzw-AlGh0": {
    "title": "GRGT or GTGR new 2027",
@@ -71,13 +59,37 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-07T01:56:12Z"
+   "updated_at": "2026-12-07T11:45:30Z"
+  },
+  "fOVn5vmiYp8": {
+   "title": "Toyota GR GT: V8 Up Front, Gearbox at the Back. Why?",
+   "url": "https://youtube.com/watch?v=fOVn5vmiYp8",
+   "comment_count": 2,
+   "sampled": 2,
+   "positive": 0,
+   "neutral": 2,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-07T11:45:30Z"
+  },
+  "XHsKdO108oQ": {
+   "title": "Toyota GR GT vs GR GT3: Mirip Tapi Beda! #ToyotaGR #GRGT3 #Supercar #RacingDNA #HobbyClubID",
+   "url": "https://youtube.com/watch?v=XHsKdO108oQ",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-07T11:45:30Z"
   }
  },
  "totals": {
-  "sampled": 14,
+  "sampled": 17,
   "positive": 7,
-  "neutral": 5,
+  "neutral": 8,
   "negative": 1,
   "unscored": 1
  }
