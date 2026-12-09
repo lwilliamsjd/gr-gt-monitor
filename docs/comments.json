@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-08T13:26:24Z",
+ "updated_at": "2026-12-09T00:50:00Z",
  "videos": {
   "JJyAvsthAjM": {
    "title": "GR GT IS HERE!! Toyota’s V8 super car!",
@@ -11,19 +11,19 @@
    "negative": 2,
    "unscored": 0,
    "avg_score": 0.257,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "updated_at": "2026-12-09T00:50:00Z"
   },
   "JWNdqTkaPYo": {
    "title": "Top 10 FASTEST GT Cars In The World 2027 - New Toyota GR GT is a Porsche KILLER!",
    "url": "https://youtube.com/watch?v=JWNdqTkaPYo",
-   "comment_count": 2,
-   "sampled": 2,
-   "positive": 1,
+   "comment_count": 4,
+   "sampled": 3,
+   "positive": 2,
    "neutral": 1,
    "negative": 0,
    "unscored": 0,
-   "avg_score": 0.383,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "avg_score": 0.402,
+   "updated_at": "2026-12-09T00:50:00Z"
   },
   "NgfPUkScr1M": {
    "title": "Toyota GR GT REVEALED — 641 HP Twin-Turbo V8 Supercar With NO Toyota Badge",
@@ -47,7 +47,7 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "updated_at": "2026-12-09T00:50:00Z"
   },
   "fOVn5vmiYp8": {
    "title": "Toyota GR GT: V8 Up Front, Gearbox at the Back. Why?",
@@ -59,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "updated_at": "2026-12-09T00:50:00Z"
   },
   "XHsKdO108oQ": {
    "title": "Toyota GR GT vs GR GT3: Mirip Tapi Beda! #ToyotaGR #GRGT3 #Supercar #RacingDNA #HobbyClubID",
@@ -76,14 +76,14 @@
   "a0aOoQXmDos": {
    "title": "TOYOTA GR GT 2027 🔥",
    "url": "https://youtube.com/watch?v=a0aOoQXmDos",
-   "comment_count": 18,
-   "sampled": 12,
+   "comment_count": 21,
+   "sampled": 15,
    "positive": 2,
-   "neutral": 8,
+   "neutral": 10,
    "negative": 0,
-   "unscored": 2,
-   "avg_score": 0.084,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "unscored": 3,
+   "avg_score": 0.07,
+   "updated_at": "2026-12-09T00:50:00Z"
   },
   "GvvlP6UCDc0": {
    "title": "TOYOTA'S V8 HYBRID BEAST! | #2027 GR GT Supercar Revealed#",
@@ -95,14 +95,14 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-08T13:26:24Z"
+   "updated_at": "2026-12-09T00:50:00Z"
   }
  },
  "totals": {
-  "sampled": 36,
-  "positive": 9,
-  "neutral": 22,
+  "sampled": 40,
+  "positive": 10,
+  "neutral": 24,
   "negative": 2,
-  "unscored": 3
+  "unscored": 4
  }
 }
