@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-12T19:52:10Z",
+ "updated_at": "2026-12-13T08:43:55Z",
  "videos": {
-  "XHsKdO108oQ": {
-   "title": "Toyota GR GT vs GR GT3: Mirip Tapi Beda! #ToyotaGR #GRGT3 #Supercar #RacingDNA #HobbyClubID",
-   "url": "https://youtube.com/watch?v=XHsKdO108oQ",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-07T11:45:30Z"
-  },
   "a0aOoQXmDos": {
    "title": "TOYOTA GR GT 2027 🔥",
    "url": "https://youtube.com/watch?v=a0aOoQXmDos",
@@ -23,19 +11,7 @@
    "negative": 0,
    "unscored": 3,
    "avg_score": 0.08,
-   "updated_at": "2026-12-12T19:52:10Z"
-  },
-  "GvvlP6UCDc0": {
-   "title": "TOYOTA'S V8 HYBRID BEAST! | #2027 GR GT Supercar Revealed#",
-   "url": "https://youtube.com/watch?v=GvvlP6UCDc0",
-   "comment_count": 4,
-   "sampled": 3,
-   "positive": 0,
-   "neutral": 3,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-12T19:52:10Z"
+   "updated_at": "2026-12-13T08:43:55Z"
   },
   "0yi7sjWbULs": {
    "title": "The new TOYOTA GR GT3 has arrived at DAYTONA!! #carenthusiasts #toyotagrgt",
@@ -71,7 +47,7 @@
    "negative": 1,
    "unscored": 0,
    "avg_score": 0.087,
-   "updated_at": "2026-12-12T19:52:10Z"
+   "updated_at": "2026-12-13T08:43:55Z"
   },
   "-0rzgITtIU4": {
    "title": "Toyota GR GT | Studio Film | Unreal Engine",
@@ -83,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.475,
-   "updated_at": "2026-12-12T19:52:10Z"
+   "updated_at": "2026-12-13T08:43:55Z"
   },
   "1fI2B6kqaSQ": {
    "title": "How Toyota's New V8 Supercar Really Works | The GR GT Explained",
@@ -95,7 +71,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.296,
-   "updated_at": "2026-12-12T19:52:10Z"
+   "updated_at": "2026-12-13T08:43:55Z"
   },
   "oZNvDLbe03Q": {
    "title": "Unboxed GRGT Short20 EN",
@@ -107,13 +83,25 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-12T19:52:10Z"
+   "updated_at": "2026-12-13T08:43:55Z"
+  },
+  "OmywYUuhsAU": {
+   "title": "Why Toyota’s GR GT Can Sit So Low",
+   "url": "https://youtube.com/watch?v=OmywYUuhsAU",
+   "comment_count": 2,
+   "sampled": 0,
+   "positive": 0,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": null,
+   "updated_at": "2026-12-13T08:43:55Z"
   }
  },
  "totals": {
-  "sampled": 27,
+  "sampled": 23,
   "positive": 6,
-  "neutral": 17,
+  "neutral": 13,
   "negative": 1,
   "unscored": 3
  }
