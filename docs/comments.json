@@ -1,29 +1,17 @@
 {
- "updated_at": "2026-12-14T01:06:49Z",
+ "updated_at": "2026-12-14T15:49:59Z",
  "videos": {
-  "a0aOoQXmDos": {
-   "title": "TOYOTA GR GT 2027 🔥",
-   "url": "https://youtube.com/watch?v=a0aOoQXmDos",
-   "comment_count": 22,
-   "sampled": 16,
-   "positive": 3,
-   "neutral": 10,
-   "negative": 0,
-   "unscored": 3,
-   "avg_score": 0.08,
-   "updated_at": "2026-12-14T01:06:49Z"
-  },
   "0yi7sjWbULs": {
    "title": "The new TOYOTA GR GT3 has arrived at DAYTONA!! #carenthusiasts #toyotagrgt",
    "url": "https://youtube.com/watch?v=0yi7sjWbULs",
-   "comment_count": 1,
-   "sampled": 1,
+   "comment_count": 2,
+   "sampled": 2,
    "positive": 0,
-   "neutral": 1,
+   "neutral": 2,
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-10T04:18:15Z"
+   "updated_at": "2026-12-14T15:49:59Z"
   },
   "btDbc6EMJPA": {
    "title": "2027 Toyota GR GT — 641 HP Hybrid V8 Supercar, Toyota's First Since the LFA",
@@ -47,7 +35,7 @@
    "negative": 1,
    "unscored": 0,
    "avg_score": 0.087,
-   "updated_at": "2026-12-14T01:06:49Z"
+   "updated_at": "2026-12-14T15:49:59Z"
   },
   "1fI2B6kqaSQ": {
    "title": "How Toyota's New V8 Supercar Really Works | The GR GT Explained",
@@ -83,7 +71,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": null,
-   "updated_at": "2026-12-14T01:06:49Z"
+   "updated_at": "2026-12-14T15:49:59Z"
   },
   "UQz5iQGY4Mk": {
    "title": "Toyota GR GT Prototype in Every Detail 🔥🌙 Night Vibes #carlovers #nightvibes #cardetails #shorts",
@@ -95,26 +83,38 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.493,
-   "updated_at": "2026-12-14T01:06:49Z"
+   "updated_at": "2026-12-14T15:49:59Z"
   },
   "H8BrlIKhy1A": {
    "title": "GR GT and GR GT3 at WeatherTech Raceway Laguna Seca",
    "url": "https://youtube.com/watch?v=H8BrlIKhy1A",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 1,
+   "comment_count": 2,
+   "sampled": 2,
+   "positive": 2,
    "neutral": 0,
    "negative": 0,
    "unscored": 0,
-   "avg_score": 0.382,
-   "updated_at": "2026-12-14T01:06:49Z"
+   "avg_score": 0.689,
+   "updated_at": "2026-12-14T15:49:59Z"
+  },
+  "v1SLknxIG4A": {
+   "title": "How 5 Engines Sound at Full Rev | Nissan Skyline V38 to Toyota GR GT",
+   "url": "https://youtube.com/watch?v=v1SLknxIG4A",
+   "comment_count": 14,
+   "sampled": 13,
+   "positive": 6,
+   "neutral": 4,
+   "negative": 3,
+   "unscored": 0,
+   "avg_score": 0.168,
+   "updated_at": "2026-12-14T15:49:59Z"
   }
  },
  "totals": {
-  "sampled": 24,
-  "positive": 7,
-  "neutral": 13,
-  "negative": 1,
-  "unscored": 3
+  "sampled": 23,
+  "positive": 11,
+  "neutral": 8,
+  "negative": 4,
+  "unscored": 0
  }
 }
