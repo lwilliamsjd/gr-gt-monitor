@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T08:43:55Z",
+ "updated_at": "2026-12-14T01:06:49Z",
  "videos": {
   "a0aOoQXmDos": {
    "title": "TOYOTA GR GT 2027 🔥",
@@ -11,7 +11,7 @@
    "negative": 0,
    "unscored": 3,
    "avg_score": 0.08,
-   "updated_at": "2026-12-13T08:43:55Z"
+   "updated_at": "2026-12-14T01:06:49Z"
   },
   "0yi7sjWbULs": {
    "title": "The new TOYOTA GR GT3 has arrived at DAYTONA!! #carenthusiasts #toyotagrgt",
@@ -47,19 +47,7 @@
    "negative": 1,
    "unscored": 0,
    "avg_score": 0.087,
-   "updated_at": "2026-12-13T08:43:55Z"
-  },
-  "-0rzgITtIU4": {
-   "title": "Toyota GR GT | Studio Film | Unreal Engine",
-   "url": "https://youtube.com/watch?v=-0rzgITtIU4",
-   "comment_count": 2,
-   "sampled": 1,
-   "positive": 1,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.475,
-   "updated_at": "2026-12-13T08:43:55Z"
+   "updated_at": "2026-12-14T01:06:49Z"
   },
   "1fI2B6kqaSQ": {
    "title": "How Toyota's New V8 Supercar Really Works | The GR GT Explained",
@@ -71,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.296,
-   "updated_at": "2026-12-13T08:43:55Z"
+   "updated_at": "2026-12-14T01:06:49Z"
   },
   "oZNvDLbe03Q": {
    "title": "Unboxed GRGT Short20 EN",
@@ -95,12 +83,36 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": null,
-   "updated_at": "2026-12-13T08:43:55Z"
+   "updated_at": "2026-12-14T01:06:49Z"
+  },
+  "UQz5iQGY4Mk": {
+   "title": "Toyota GR GT Prototype in Every Detail 🔥🌙 Night Vibes #carlovers #nightvibes #cardetails #shorts",
+   "url": "https://youtube.com/watch?v=UQz5iQGY4Mk",
+   "comment_count": 2,
+   "sampled": 1,
+   "positive": 1,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.493,
+   "updated_at": "2026-12-14T01:06:49Z"
+  },
+  "H8BrlIKhy1A": {
+   "title": "GR GT and GR GT3 at WeatherTech Raceway Laguna Seca",
+   "url": "https://youtube.com/watch?v=H8BrlIKhy1A",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 1,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.382,
+   "updated_at": "2026-12-14T01:06:49Z"
   }
  },
  "totals": {
-  "sampled": 23,
-  "positive": 6,
+  "sampled": 24,
+  "positive": 7,
   "neutral": 13,
   "negative": 1,
   "unscored": 3
