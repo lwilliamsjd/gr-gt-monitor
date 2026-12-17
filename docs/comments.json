@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T18:06:42Z",
+ "updated_at": "2026-12-17T00:20:25Z",
  "videos": {
   "OmywYUuhsAU": {
    "title": "Why Toyota’s GR GT Can Sit So Low",
@@ -23,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.493,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T00:20:25Z"
   },
   "H8BrlIKhy1A": {
    "title": "GR GT and GR GT3 at WeatherTech Raceway Laguna Seca",
@@ -35,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.54,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T00:20:25Z"
   },
   "v1SLknxIG4A": {
    "title": "How 5 Engines Sound at Full Rev | Nissan Skyline V38 to Toyota GR GT",
@@ -47,7 +47,7 @@
    "negative": 3,
    "unscored": 0,
    "avg_score": 0.168,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T00:20:25Z"
   },
   "xldO7L6NxkM": {
    "title": "🏎️ Toyota GR GT Concept: Night Track Shredder",
@@ -59,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T00:20:25Z"
   },
   "znI-OCNqb9U": {
    "title": "GRGT3#toyota #grgt #ロブロックス #dejp #youtubeshorts",
@@ -71,13 +71,25 @@
    "negative": 0,
    "unscored": 2,
    "avg_score": null,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T00:20:25Z"
+  },
+  "tkKLcOsjJoQ": {
+   "title": "GR GT3 FASTEST? | 2027 IMSA Testing at Daytona REPORT",
+   "url": "https://youtube.com/watch?v=tkKLcOsjJoQ",
+   "comment_count": 28,
+   "sampled": 15,
+   "positive": 11,
+   "neutral": 4,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.341,
+   "updated_at": "2026-12-17T00:20:25Z"
   }
  },
  "totals": {
-  "sampled": 21,
-  "positive": 11,
-  "neutral": 5,
+  "sampled": 36,
+  "positive": 22,
+  "neutral": 9,
   "negative": 3,
   "unscored": 2
  }
