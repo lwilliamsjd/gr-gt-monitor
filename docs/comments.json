@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-17T13:28:23Z",
+ "updated_at": "2026-12-17T19:07:24Z",
  "videos": {
-  "OmywYUuhsAU": {
-   "title": "Why Toyota’s GR GT Can Sit So Low",
-   "url": "https://youtube.com/watch?v=OmywYUuhsAU",
-   "comment_count": 2,
-   "sampled": 0,
-   "positive": 0,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": null,
-   "updated_at": "2026-12-17T06:12:19Z"
-  },
   "UQz5iQGY4Mk": {
    "title": "Toyota GR GT Prototype in Every Detail 🔥🌙 Night Vibes #carlovers #nightvibes #cardetails #shorts",
    "url": "https://youtube.com/watch?v=UQz5iQGY4Mk",
@@ -95,7 +83,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-17T06:12:19Z"
+   "updated_at": "2026-12-17T19:07:24Z"
   },
   "XzFrEh3RgLc": {
    "title": "Toyota's Next Supercar? The 2027 GR GT Explained",
@@ -107,13 +95,25 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.421,
-   "updated_at": "2026-12-17T06:12:19Z"
+   "updated_at": "2026-12-17T19:07:24Z"
+  },
+  "NmF1K889I5g": {
+   "title": "Toyota GR GT vs Lexus LFA: V8 Power or V10 Sound?",
+   "url": "https://youtube.com/watch?v=NmF1K889I5g",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-17T19:07:24Z"
   }
  },
  "totals": {
-  "sampled": 39,
+  "sampled": 40,
   "positive": 23,
-  "neutral": 10,
+  "neutral": 11,
   "negative": 4,
   "unscored": 2
  }
