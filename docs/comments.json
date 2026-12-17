@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-17T00:20:25Z",
+ "updated_at": "2026-12-17T06:12:19Z",
  "videos": {
   "OmywYUuhsAU": {
    "title": "Why Toyota’s GR GT Can Sit So Low",
@@ -11,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": null,
-   "updated_at": "2026-12-16T18:06:42Z"
+   "updated_at": "2026-12-17T06:12:19Z"
   },
   "UQz5iQGY4Mk": {
    "title": "Toyota GR GT Prototype in Every Detail 🔥🌙 Night Vibes #carlovers #nightvibes #cardetails #shorts",
@@ -84,12 +84,36 @@
    "unscored": 0,
    "avg_score": 0.341,
    "updated_at": "2026-12-17T00:20:25Z"
+  },
+  "xIaVxCGzt8w": {
+   "title": "Toyota GR GT ရဲ့ နောက်ကွယ်က သမိုင်း | Nürburgring 24H",
+   "url": "https://youtube.com/watch?v=xIaVxCGzt8w",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-17T06:12:19Z"
+  },
+  "XzFrEh3RgLc": {
+   "title": "Toyota's Next Supercar? The 2027 GR GT Explained",
+   "url": "https://youtube.com/watch?v=XzFrEh3RgLc",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 1,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.421,
+   "updated_at": "2026-12-17T06:12:19Z"
   }
  },
  "totals": {
-  "sampled": 36,
-  "positive": 22,
-  "neutral": 9,
+  "sampled": 38,
+  "positive": 23,
+  "neutral": 10,
   "negative": 3,
   "unscored": 2
  }
