@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-18T02:29:57Z",
+ "updated_at": "2026-12-18T09:51:25Z",
  "videos": {
-  "UQz5iQGY4Mk": {
-   "title": "Toyota GR GT Prototype in Every Detail 🔥🌙 Night Vibes #carlovers #nightvibes #cardetails #shorts",
-   "url": "https://youtube.com/watch?v=UQz5iQGY4Mk",
-   "comment_count": 2,
-   "sampled": 1,
-   "positive": 1,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.493,
-   "updated_at": "2026-12-17T22:53:39Z"
-  },
   "H8BrlIKhy1A": {
    "title": "GR GT and GR GT3 at WeatherTech Raceway Laguna Seca",
    "url": "https://youtube.com/watch?v=H8BrlIKhy1A",
@@ -23,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.54,
-   "updated_at": "2026-12-17T22:53:39Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   },
   "v1SLknxIG4A": {
    "title": "How 5 Engines Sound at Full Rev | Nissan Skyline V38 to Toyota GR GT",
@@ -35,19 +23,7 @@
    "negative": 3,
    "unscored": 0,
    "avg_score": 0.168,
-   "updated_at": "2026-12-17T22:53:39Z"
-  },
-  "xldO7L6NxkM": {
-   "title": "🏎️ Toyota GR GT Concept: Night Track Shredder",
-   "url": "https://youtube.com/watch?v=xldO7L6NxkM",
-   "comment_count": 2,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-17T22:53:39Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   },
   "znI-OCNqb9U": {
    "title": "GRGT3#toyota #grgt #ロブロックス #dejp #youtubeshorts",
@@ -59,7 +35,7 @@
    "negative": 0,
    "unscored": 2,
    "avg_score": null,
-   "updated_at": "2026-12-17T22:53:39Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   },
   "tkKLcOsjJoQ": {
    "title": "GR GT3 FASTEST? | 2027 IMSA Testing at Daytona REPORT",
@@ -71,7 +47,7 @@
    "negative": 1,
    "unscored": 0,
    "avg_score": 0.313,
-   "updated_at": "2026-12-17T22:53:39Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   },
   "xIaVxCGzt8w": {
    "title": "Toyota GR GT ရဲ့ နောက်ကွယ်က သမိုင်း | Nürburgring 24H",
@@ -83,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-18T02:29:57Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   },
   "XzFrEh3RgLc": {
    "title": "Toyota's Next Supercar? The 2027 GR GT Explained",
@@ -107,13 +83,13 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-18T02:29:57Z"
+   "updated_at": "2026-12-18T09:51:25Z"
   }
  },
  "totals": {
-  "sampled": 41,
-  "positive": 23,
-  "neutral": 12,
+  "sampled": 39,
+  "positive": 22,
+  "neutral": 11,
   "negative": 4,
   "unscored": 2
  }
