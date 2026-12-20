@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-20T18:37:30Z",
+ "updated_at": "2026-12-20T22:34:09Z",
  "videos": {
   "xIaVxCGzt8w": {
    "title": "Toyota GR GT ရဲ့ နောက်ကွယ်က သမိုင်း | Nürburgring 24H",
@@ -11,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-20T13:33:22Z"
+   "updated_at": "2026-12-20T22:34:09Z"
   },
   "NmF1K889I5g": {
    "title": "Toyota GR GT vs Lexus LFA: V8 Power or V10 Sound?",
@@ -23,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-20T13:33:22Z"
+   "updated_at": "2026-12-20T22:34:09Z"
   },
   "TceZDgxTZ9o": {
    "title": "2027 Toyota GR GT The Twin-Turbo V8 Supercar Toyota Enthusiasts #shorts #toyota #toyotagr #supercars",
@@ -47,38 +47,38 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-20T13:33:22Z"
+   "updated_at": "2026-12-20T22:34:09Z"
   },
   "NvPf2-BJTKk": {
    "title": "🔥 Toyota GR GT – 641 HP Japanese Supercar Beast! 🇯🇵🏎️ #Shorts",
    "url": "https://youtube.com/watch?v=NvPf2-BJTKk",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
+   "comment_count": 3,
+   "sampled": 3,
+   "positive": 2,
    "neutral": 1,
    "negative": 0,
    "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-20T13:33:22Z"
+   "avg_score": 0.293,
+   "updated_at": "2026-12-20T22:34:09Z"
   },
   "fFMjp7YnfKs": {
    "title": "GR GT3 ENEOS32号車！ #GRGT #GRGT3 #TOYOTA #トヨタ #GR #トヨタGRGT #automobile #車 #自動車 #CAR",
    "url": "https://youtube.com/watch?v=fFMjp7YnfKs",
-   "comment_count": 6,
-   "sampled": 2,
+   "comment_count": 10,
+   "sampled": 4,
    "positive": 0,
    "neutral": 0,
    "negative": 0,
-   "unscored": 2,
+   "unscored": 4,
    "avg_score": null,
-   "updated_at": "2026-12-20T13:33:22Z"
+   "updated_at": "2026-12-20T22:34:09Z"
   }
  },
  "totals": {
-  "sampled": 8,
-  "positive": 1,
+  "sampled": 12,
+  "positive": 3,
   "neutral": 4,
   "negative": 0,
-  "unscored": 3
+  "unscored": 5
  }
 }
