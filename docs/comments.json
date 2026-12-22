@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-22T16:58:11Z",
+ "updated_at": "2026-12-22T22:10:56Z",
  "videos": {
-  "NmF1K889I5g": {
-   "title": "Toyota GR GT vs Lexus LFA: V8 Power or V10 Sound?",
-   "url": "https://youtube.com/watch?v=NmF1K889I5g",
-   "comment_count": 2,
-   "sampled": 2,
-   "positive": 0,
-   "neutral": 2,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-22T16:58:11Z"
-  },
   "LQ0S9exNwko": {
    "title": "Toyota GR GT vs Mercedes-AMG GT 63: ¿puede Toyota con AMG? | Face2Face",
    "url": "https://youtube.com/watch?v=LQ0S9exNwko",
@@ -23,7 +11,7 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-22T09:10:49Z"
+   "updated_at": "2026-12-22T22:10:56Z"
   },
   "NvPf2-BJTKk": {
    "title": "🔥 Toyota GR GT – 641 HP Japanese Supercar Beast! 🇯🇵🏎️ #Shorts",
@@ -87,9 +75,9 @@
   }
  },
  "totals": {
-  "sampled": 14,
+  "sampled": 12,
   "positive": 3,
-  "neutral": 4,
+  "neutral": 2,
   "negative": 0,
   "unscored": 7
  }
