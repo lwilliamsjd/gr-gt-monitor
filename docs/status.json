@@ -1,45 +1,45 @@
 {
-  "last_run": "2026-12-21T19:13:52Z",
-  "total": 1683,
-  "added": 10,
+  "last_run": "2026-12-22T01:37:26Z",
+  "total": 1687,
+  "added": 4,
   "archived_total": 206,
-  "last_new": "2026-12-21T19:13:52Z",
+  "last_new": "2026-12-22T01:37:26Z",
   "sources": {
     "google_news": {
       "status": "ok",
       "fetched": 227,
       "new": 0,
       "noise": 1,
-      "duplicate": 191,
+      "duplicate": 190,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-12T04:19:38Z"
     },
     "youtube": {
       "status": "ok",
       "fetched": 75,
-      "new": 7,
-      "noise": 8,
-      "duplicate": 44,
+      "new": 2,
+      "noise": 11,
+      "duplicate": 48,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
-      "last_new": "2026-12-21T19:13:52Z"
+      "last_success": "2026-12-22T01:37:26Z",
+      "last_new": "2026-12-22T01:37:26Z"
     },
     "bluesky": {
       "status": "ok",
       "fetched": 147,
-      "new": 0,
+      "new": 2,
       "noise": 4,
       "duplicate": 81,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
-      "last_new": "2026-12-20T13:33:22Z"
+      "last_success": "2026-12-22T01:37:26Z",
+      "last_new": "2026-12-22T01:37:26Z"
     },
     "newsdata": {
       "status": "ok",
@@ -50,7 +50,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-19T00:41:49Z"
     },
     "gdelt": {
@@ -63,20 +63,20 @@
         "HTTP 429 for \"GR GT\" toyota"
       ],
       "consecutive_failures": 0,
-      "consecutive_empty": 9,
-      "last_success": "2026-12-21T19:13:52Z",
+      "consecutive_empty": 10,
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": null
     },
     "bing_news": {
       "status": "ok",
-      "fetched": 23,
+      "fetched": 24,
       "new": 0,
       "noise": 0,
-      "duplicate": 23,
+      "duplicate": 24,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-21T02:20:53Z"
     },
     "mastodon": {
@@ -88,7 +88,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-04T10:20:58Z"
     },
     "hackernews": {
@@ -100,7 +100,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-10-12T18:12:08Z"
     },
     "lemmy": {
@@ -112,7 +112,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": null
     },
     "podcasts": {
@@ -124,19 +124,19 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-14T15:49:59Z"
     },
     "forum:grgtforum.com/forums/-/index.rss": {
       "status": "ok",
       "fetched": 6,
-      "new": 3,
+      "new": 0,
       "noise": 0,
-      "duplicate": 3,
+      "duplicate": 6,
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-21T19:13:52Z"
     },
     "forum:lexusenthusiast.com/forums/forums/toyota-GR/index.rss": {
@@ -148,7 +148,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": "2026-12-16T18:06:42Z"
     },
     "youtube_comments": {
@@ -160,7 +160,7 @@
       "errors": [],
       "consecutive_failures": 0,
       "consecutive_empty": 0,
-      "last_success": "2026-12-21T19:13:52Z",
+      "last_success": "2026-12-22T01:37:26Z",
       "last_new": null
     }
   },
