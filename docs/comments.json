@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-23T17:58:09Z",
+ "updated_at": "2026-12-23T23:15:06Z",
  "videos": {
   "LQ0S9exNwko": {
    "title": "Toyota GR GT vs Mercedes-AMG GT 63: ¿puede Toyota con AMG? | Face2Face",
@@ -11,18 +11,6 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-23T17:58:09Z"
-  },
-  "NvPf2-BJTKk": {
-   "title": "🔥 Toyota GR GT – 641 HP Japanese Supercar Beast! 🇯🇵🏎️ #Shorts",
-   "url": "https://youtube.com/watch?v=NvPf2-BJTKk",
-   "comment_count": 3,
-   "sampled": 3,
-   "positive": 2,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.293,
    "updated_at": "2026-12-23T17:58:09Z"
   },
   "fFMjp7YnfKs": {
@@ -75,9 +63,9 @@
   }
  },
  "totals": {
-  "sampled": 14,
-  "positive": 4,
-  "neutral": 2,
+  "sampled": 11,
+  "positive": 2,
+  "neutral": 1,
   "negative": 1,
   "unscored": 7
  }
