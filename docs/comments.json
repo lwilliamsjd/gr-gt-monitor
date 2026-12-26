@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-26T01:21:24Z",
+ "updated_at": "2026-12-26T07:26:35Z",
  "videos": {
-  "pxkS-_c2oWM": {
-   "title": "TOYOTA GR GT vs HONDA NSX!!",
-   "url": "https://youtube.com/watch?v=pxkS-_c2oWM",
-   "comment_count": 4,
-   "sampled": 3,
-   "positive": 2,
-   "neutral": 0,
-   "negative": 1,
-   "unscored": 0,
-   "avg_score": 0.281,
-   "updated_at": "2026-12-26T01:21:24Z"
-  },
   "7Yv79kSmxIo": {
    "title": "GR GT 650PS V8 Hybrid 🔥 #shorts",
    "url": "https://youtube.com/watch?v=7Yv79kSmxIo",
@@ -23,19 +11,7 @@
    "negative": 0,
    "unscored": 1,
    "avg_score": null,
-   "updated_at": "2026-12-26T01:21:24Z"
-  },
-  "F8rw3oth8fc": {
-   "title": "Toyota really put a 641 hp twin-turbo V8 in this GR GT #shorts",
-   "url": "https://youtube.com/watch?v=F8rw3oth8fc",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 1,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.0,
-   "updated_at": "2026-12-26T01:21:24Z"
+   "updated_at": "2026-12-26T07:26:35Z"
   },
   "n_lkGbKhbU0": {
    "title": "641 HP Toyota GR GT Is Rear Wheel Drive! #Shorts",
@@ -47,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-26T01:21:24Z"
+   "updated_at": "2026-12-26T07:26:35Z"
   },
   "4xTEpAhQXJ0": {
    "title": "Toyota GR GT Targets 199 MPH! #Shorts",
@@ -59,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.299,
-   "updated_at": "2026-12-26T01:21:24Z"
+   "updated_at": "2026-12-26T07:26:35Z"
   },
   "18Y5Sseqgb4": {
    "title": "TOYOTA GR GT #toyotagrgt #velocidademáxima #deportivos #elegante",
@@ -71,14 +47,26 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-26T01:21:24Z"
+   "updated_at": "2026-12-26T07:26:35Z"
+  },
+  "TdVeOdAAUhs": {
+   "title": "Japan's Toyota GR GT: 20 Years of Obsession Takes On the World | Toyota",
+   "url": "https://youtube.com/watch?v=TdVeOdAAUhs",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 1,
+   "neutral": 0,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.761,
+   "updated_at": "2026-12-26T07:26:35Z"
   }
  },
  "totals": {
-  "sampled": 9,
-  "positive": 3,
-  "neutral": 4,
-  "negative": 1,
+  "sampled": 6,
+  "positive": 2,
+  "neutral": 3,
+  "negative": 0,
   "unscored": 1
  }
 }
