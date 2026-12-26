@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-26T07:26:35Z",
+ "updated_at": "2026-12-26T14:58:56Z",
  "videos": {
-  "7Yv79kSmxIo": {
-   "title": "GR GT 650PS V8 Hybrid 🔥 #shorts",
-   "url": "https://youtube.com/watch?v=7Yv79kSmxIo",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 1,
-   "avg_score": null,
-   "updated_at": "2026-12-26T07:26:35Z"
-  },
   "n_lkGbKhbU0": {
    "title": "641 HP Toyota GR GT Is Rear Wheel Drive! #Shorts",
    "url": "https://youtube.com/watch?v=n_lkGbKhbU0",
@@ -23,7 +11,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-26T07:26:35Z"
+   "updated_at": "2026-12-26T14:58:56Z"
   },
   "4xTEpAhQXJ0": {
    "title": "Toyota GR GT Targets 199 MPH! #Shorts",
@@ -35,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.299,
-   "updated_at": "2026-12-26T07:26:35Z"
+   "updated_at": "2026-12-26T14:58:56Z"
   },
   "18Y5Sseqgb4": {
    "title": "TOYOTA GR GT #toyotagrgt #velocidademáxima #deportivos #elegante",
@@ -47,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-26T07:26:35Z"
+   "updated_at": "2026-12-26T14:58:56Z"
   },
   "TdVeOdAAUhs": {
    "title": "Japan's Toyota GR GT: 20 Years of Obsession Takes On the World | Toyota",
@@ -59,14 +47,38 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.761,
-   "updated_at": "2026-12-26T07:26:35Z"
+   "updated_at": "2026-12-26T14:58:56Z"
+  },
+  "Dxh76_p8_zo": {
+   "title": "Toyota GR GT on Cold Mountain Roads ❄️",
+   "url": "https://youtube.com/watch?v=Dxh76_p8_zo",
+   "comment_count": 3,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-26T14:58:56Z"
+  },
+  "vGY53jKQDaU": {
+   "title": "Toyota GR GT🖤🔥#ToyotaGRGT #Toyota #GRGT #CarEdit #1million #Supercar #V8Power #JDM #CarLovers#Shorts",
+   "url": "https://youtube.com/watch?v=vGY53jKQDaU",
+   "comment_count": 1,
+   "sampled": 1,
+   "positive": 0,
+   "neutral": 1,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2026-12-26T14:58:56Z"
   }
  },
  "totals": {
-  "sampled": 6,
+  "sampled": 7,
   "positive": 2,
-  "neutral": 3,
+  "neutral": 5,
   "negative": 0,
-  "unscored": 1
+  "unscored": 0
  }
 }
