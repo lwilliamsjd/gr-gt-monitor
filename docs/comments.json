@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-28T02:56:58Z",
+ "updated_at": "2026-12-28T11:53:46Z",
  "videos": {
   "n_lkGbKhbU0": {
    "title": "641 HP Toyota GR GT Is Rear Wheel Drive! #Shorts",
@@ -23,7 +23,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.299,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "updated_at": "2026-12-28T11:53:46Z"
   },
   "18Y5Sseqgb4": {
    "title": "TOYOTA GR GT #toyotagrgt #velocidademáxima #deportivos #elegante",
@@ -35,7 +35,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "updated_at": "2026-12-28T11:53:46Z"
   },
   "TdVeOdAAUhs": {
    "title": "Japan's Toyota GR GT: 20 Years of Obsession Takes On the World | Toyota",
@@ -47,7 +47,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.761,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "updated_at": "2026-12-28T11:53:46Z"
   },
   "Dxh76_p8_zo": {
    "title": "Toyota GR GT on Cold Mountain Roads ❄️",
@@ -59,7 +59,7 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "updated_at": "2026-12-28T11:53:46Z"
   },
   "vGY53jKQDaU": {
    "title": "Toyota GR GT🖤🔥#ToyotaGRGT #Toyota #GRGT #CarEdit #1million #Supercar #V8Power #JDM #CarLovers#Shorts",
@@ -83,26 +83,26 @@
    "negative": 0,
    "unscored": 0,
    "avg_score": 0.0,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "updated_at": "2026-12-28T11:53:46Z"
   },
   "r2u8W1FiN9g": {
    "title": "The Economics of Owning a 2027 Toyota GR GT",
    "url": "https://youtube.com/watch?v=r2u8W1FiN9g",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 0,
+   "comment_count": 4,
+   "sampled": 4,
+   "positive": 2,
    "neutral": 0,
-   "negative": 1,
+   "negative": 2,
    "unscored": 0,
-   "avg_score": -0.103,
-   "updated_at": "2026-12-27T22:58:18Z"
+   "avg_score": 0.017,
+   "updated_at": "2026-12-28T11:53:46Z"
   }
  },
  "totals": {
-  "sampled": 9,
-  "positive": 2,
+  "sampled": 12,
+  "positive": 4,
   "neutral": 6,
-  "negative": 1,
+  "negative": 2,
   "unscored": 0
  }
 }
