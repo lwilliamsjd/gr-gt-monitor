@@ -1,18 +1,6 @@
 {
- "updated_at": "2026-12-31T21:58:09Z",
+ "updated_at": "2027-01-01T02:53:27Z",
  "videos": {
-  "TdVeOdAAUhs": {
-   "title": "Japan's Toyota GR GT: 20 Years of Obsession Takes On the World | Toyota",
-   "url": "https://youtube.com/watch?v=TdVeOdAAUhs",
-   "comment_count": 1,
-   "sampled": 1,
-   "positive": 1,
-   "neutral": 0,
-   "negative": 0,
-   "unscored": 0,
-   "avg_score": 0.761,
-   "updated_at": "2026-12-31T21:58:09Z"
-  },
   "r2u8W1FiN9g": {
    "title": "The Economics of Owning a 2027 Toyota GR GT",
    "url": "https://youtube.com/watch?v=r2u8W1FiN9g",
@@ -72,12 +60,24 @@
    "unscored": 0,
    "avg_score": 0.936,
    "updated_at": "2026-12-31T21:58:09Z"
+  },
+  "7N3AarjJO4c": {
+   "title": "Toyota GR GT Full Restoration! Old Damaged Paint to Stunning Metallic Blue 🔥 | AI Car #repainting",
+   "url": "https://youtube.com/watch?v=7N3AarjJO4c",
+   "comment_count": 3,
+   "sampled": 3,
+   "positive": 0,
+   "neutral": 3,
+   "negative": 0,
+   "unscored": 0,
+   "avg_score": 0.0,
+   "updated_at": "2027-01-01T02:53:27Z"
   }
  },
  "totals": {
-  "sampled": 11,
-  "positive": 7,
-  "neutral": 1,
+  "sampled": 13,
+  "positive": 6,
+  "neutral": 4,
   "negative": 3,
   "unscored": 0
  }
